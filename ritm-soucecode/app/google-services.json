@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "497746212521",
+    "project_id": "ritm-2791b",
+    "storage_bucket": "ritm-2791b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:497746212521:android:49a61c8601cc4f78e81bb8",
+        "android_client_info": {
+          "package_name": "com.ritm.habits"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "497746212521-mdl4bj8v2pg4gsnvd2p5h1dv36epj2kp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ritm.habits",
+            "certificate_hash": "134de63a5afce3ee7a66d2e0c5d379013c758a49"
+          }
+        },
+        {
+          "client_id": "497746212521-pghlh7id80fla0ge3ft9u37go5fi0o4h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOz_PO3jkAbe8inDF-nHYFZGtDBKYZpKg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "497746212521-pghlh7id80fla0ge3ft9u37go5fi0o4h.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
